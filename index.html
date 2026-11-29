@@ -20,18 +20,28 @@
     <body
         class="bg-black text-[#af6527] uppercase select-none font-sans text-lg antialiased md:subpixel-antialiased font-semibold tracking-wide text-base/6"
     >
-        <div class="z-10 w-full h-full absolute k-rain top-0 left-0 overflow-hidden pointer-events-none text-[#8a8ca47d] text-sm">
+        <div
+            class="z-10 w-full h-full absolute k-rain top-0 left-0 overflow-hidden pointer-events-none text-[#8a8ca47d] text-sm"
+        >
             <!--k-rain container-->
         </div>
-        <main class="grid grid-rows-4 gap-4 m-12 grid-cols-1 sm:grid-cols-3 z-0 realative">
+        <main
+            class="grid grid-rows-4 gap-4 m-12 grid-cols-1 sm:grid-cols-3 z-0 realative"
+        >
             <header
                 class="row flex items-center justify-center mb-8 mt-8 sm:col-start-2"
             >
-                <div
-                    class="w-44 h-44 rounded-full bg-[#af6527] z-20"
-                    style="filter: drop-shadow(0 0 10px #af6527)"
-                >
-                    <img src="assets/image/logo.png" alt="vsrate_sonychko" />
+                <div class="relative z-20 w-44 h-44 drop-shadow-[0_0_44px_#e27e31]">
+                    <div
+                        class="absolute inset-0 rounded-full bg-[radial-gradient(circle,#af6527_0%,#c9722c_40%,#e27e31_70%,transparent_100%)] blur-xl opacity-100"></div>
+                    <div
+                        class="relative z-10"
+                    >
+                        <img
+                            src="assets/image/logo.png"
+                            alt="vsrate_sonychko"
+                        />
+                    </div>
                 </div>
             </header>
 
